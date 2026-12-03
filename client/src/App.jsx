@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const API = "http://localhost:5000/api/tasks";
+const API = "https://task-manager-api-aub2.onrender.com/api/tasks";
 
 const statusColors = {
   pending: "#f59e0b",
